@@ -1,0 +1,14 @@
+.venv/
+node_modules/
+dist/
+.env
+*.db*
+*.sqlite*
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+datasets/*.csv
+*.joblib
+.cache/
+.vite/
